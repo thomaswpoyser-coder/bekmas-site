@@ -23,6 +23,8 @@
   .card p { margin:0; color:var(--muted); }
   .card a { color: var(--accent); font-weight: bold; text-decoration: none; }
   .card a:hover { text-decoration: underline; }
+  .card a.visit { display:inline-block; margin-top:10px; padding:8px 18px; border:1.5px solid var(--accent); border-radius:8px; font-family: Helvetica, Arial, sans-serif; font-size:15px; }
+  .card a.visit:hover { background: var(--accent); color:#fff; text-decoration:none; }
   .status { display:inline-block; font-size:12.5px; font-family: Helvetica, Arial, sans-serif; background:#eef3ee; color:var(--accent); border:1px solid var(--line); border-radius:20px; padding:1px 9px; margin-left:8px; vertical-align:middle; }
   .about { display:flex; gap:18px; align-items:flex-start; flex-wrap:wrap; }
   .about img { width:230px; border-radius:10px; border:1px solid var(--line); }
@@ -49,14 +51,14 @@
 
   <div class="card">
     <h3>Your Youth <span class="status">In final testing</span></h3>
-    <p>A digital home for youth groups: one group chat, questions and prayer handled safely, lessons and events in one place. Built for Christian youth groups first.<br>
-    <a href="https://youryouth.org">youryouth.org</a></p>
+    <p>A digital home for youth groups: one group chat, questions and prayer handled safely, lessons and events in one place. Built for Christian youth groups first.</p>
+    <a class="visit" href="https://youryouth.org">Visit youryouth.org</a>
   </div>
 
   <div class="card">
     <h3>Your People <span class="status">In final testing</span></h3>
-    <p>The same idea for whole churches: directory, calendar, sermons, and a public page for your church.<br>
-    <a href="https://yourpeople.church">yourpeople.church</a></p>
+    <p>The same idea for whole churches: directory, calendar, sermons, and a public page for your church.</p>
+    <a class="visit" href="https://yourpeople.church">Visit yourpeople.church</a>
   </div>
 
   <div class="card">
